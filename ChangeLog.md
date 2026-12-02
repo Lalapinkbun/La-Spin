@@ -112,3 +112,27 @@ Found Bug:
   - the text also
 - Add New OST... that dont exist in game, but it's one of the OSTs
   - The song that I dont satisfied (#08)
+
+# Change Log v1.2.0
+- Fixed when from Slot 2 back to lobby will not save player data of bug.
+- Fixed when counting Pair King are goes wrong.
+- Fixed the logic of getting Pair King and Harderrrrr.
+- Optimize the Lobby UI Deigned.
+  - well it will look like normal cuz the Canvers Scaler Setting are wrong...
+  - nvm Main Menu as well
+    - I'll fixed It when main menu need to update.
+- Add New OSTs
+  - #03. Slot 1
+  - #04. Slot 2
+  - #07. Slot 5
+    - All Done YAY!
+- Add some SFX
+- Add new art ~ Setting Icon!
+- Add the Setting on Lobby, now you can set the BGM and SFX Volume whatever you want!
+- Now the player save file will got the Volume BGM and Volume SFX value;
+  - I think when you try to update from v1.1.0.1 or below to v1.2.0 will auto update that, if not the default is 1.00 which is max, so... it's fine.
+
+*for the Android... well... if this mini game have a lot of response I'll try to do that at Final Update which is v1.3.0
+
+*and for some reason the game file is big... maybe cuz the BGM file is too big tho.
+
