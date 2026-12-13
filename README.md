@@ -122,7 +122,7 @@ Art by Lalapinkbun
 ## License
 
 - **Source Code (`Script/`, `v1.2.0 Script/`):** Licensed under the [MIT License](LICENSE). You are free to use, modify, and distribute the code with attribution.
-- **Game Assets (Music, Audio, Art, UI, and `pic/`):** **All Rights Reserved.** Copyright © 2026 Lalapinkbun. You may not reproduce, distribute, or use these assets in other projects without explicit permission.
+- **Game Assets (Music, Audio, Art, UI, and `pic/`):** **All Rights Reserved.** Copyright © 2025 Lalapinkbun. You may not reproduce, distribute, or use these assets in other projects without explicit permission.
 
 
 # More
